@@ -21,4 +21,4 @@ flowchart LR
     R --> A
 ```
 
-**Links:** [Website](https://amalmehta.github.io/SpectrogramStudio/) · [Setup and use](docs/INSTRUCTIONS.md) · [System design](docs/SYSTEM-DESIGN.md) · [File structure](docs/FILE-STRUCTURE.md) · [Original brief](Spectrogram%20Studio.md)
+**Links:** [Website](https://amalmehta.github.io/SpectrogramStudio/) · [Setup and use](docs/INSTRUCTIONS.md) · [System design](docs/SYSTEM-DESIGN.md) · [File structure](docs/FILE-STRUCTURE.md)

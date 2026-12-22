@@ -4,3 +4,8 @@ DerivedData/
 xcuserdata/
 .DS_Store
 .claude/
+
+# Build notes, kept local
+/CLAUDE.md
+/Shortcuts.md
+/Spectrogram Studio.md

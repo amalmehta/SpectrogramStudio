@@ -3,7 +3,6 @@
 ```
 Spectrogram Studio/
 ├── README.md                          Overview: screenshots, pipeline diagram, links
-├── Spectrogram Studio.md              The original brief (with assumptions and changelog)
 ├── project.yml                        XcodeGen spec, the source of truth for the Xcode project
 ├── Spectrogram Studio.xcodeproj       Generated from project.yml (committed so it opens without XcodeGen)
 │
